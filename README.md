@@ -2,7 +2,7 @@
 
 Coordinates, all at the same version:
 
-<!-- coco-version -->1.2.0-alpha.30fb35f<!-- /coco-version -->
+<!-- coco-version -->1.2.0-alpha.1de346a<!-- /coco-version -->
 
 - buzz.getcoco:cococlientsdk-java
 - buzz.getcoco:cocomediasdk-java
@@ -42,13 +42,13 @@ GM0bp3/7JHxcNt+jIiEzdhwTczYiOryzWCrJSgYW0oVU2CYD3bs28qMzsw6JJ3B/
 KYJ3CWaiWlpiw/djjxPE2HjlXFXWWW0wORGFABEBAAG0Q0VsZWFyIFNvbHV0aW9u
 cyAoR1BHIGtleSBmb3IgY29jbyBtb25vIHJlcG8pIDxtYWlsQGVsZWFyLnNvbHV0
 aW9ucz6JAVcEEwEIAEECGwMFCwkIBwICIgIGFQoJCAsCBBYCAwECHgcCF4AWIQSX
-Lkh+bbsYMB87NjIEHhYMLhQI+wUCaxlMEwUJCjYDBgAKCRAEHhYMLhQI+0FjB/4k
-qNAOv1846KzVRU63xCTgFaxjlJNGQzb3iS9rb2UUk/0N+tpNTa/SAeWuXQEa1lPX
-V1EtpWlOyeswHV5z/L0w0EWqoNCWMui57FB7dK+16q94UWpB83C5QwZ8AhcBtnJB
-5oyWaYWNCsrKfvqivT16xV+/hWi6RHL2B395jgPargabiucqFhx+0RsaSGpvs3RE
-x3xLwOk0LHHnWGadc0NHE+VDtxH4lsnB9fyHYMTxOTw7BiPibwQgTp/X9fHYLmDi
-F2/Ub2xJZUr4zE0tujGqhATvR8Qf8MJDGIYT3qbtezYtAjjN5Ya3kyxKn32oLn4n
-gLNOXQsszMPwQNb/irDGuQENBGSlsA0BCADKsG5CoXhC5qAgaoRvY6LeQRX1hn7y
+Lkh+bbsYMB87NjIEHhYMLhQI+wUCaxlQZAUJCjYHVwAKCRAEHhYMLhQI+1mqB/47
+2vRvgo6bRxyMhoDIoTweecs/0u0otJfkRbiHQAhzfl4iqNeac/vzxaB4KWeJb03L
+23B6zB4ZfeTDsOIORBuTahISQMRZLXZupQpAOvbEi0im24mmm3+TQHsLZ7610NAE
+oHby/0VFJN0PHneMZnhKmnczIZuBgWF4uULislki087WJcdihhMCrVTqwtTeiqNo
+TQbjD+YMuBFR0ES+ZH9qT4JdYf9zjZqtFuJSM84a9ja1KLUuGkAFZD8BDis0kFxE
+Shkp6eV05hj9ItT6azZ1/rLQYfPgg8fAxfxai5nohDyoR+xv5F9xSW2eA+QNzZkD
+SHJJMZbZRk7aRSPvBjaPuQENBGSlsA0BCADKsG5CoXhC5qAgaoRvY6LeQRX1hn7y
 yuy+/HiBExWLogizoQ93pR9/F8zN31P9rcv6awyNVxD5qFNrn+0NqX7lFX/N+27F
 0d6/tj1Po8n9HPoUN9bttyqZ9G6b4D24jrMuZGoC7+v50FfHEpGbxV2QgckTq3rt
 z0PH6UhnEzZAbFsdb5kRzsSWxHgFYe5ISZybGuPlJj5/p/t8iiuLEiPRIgygjPLK
@@ -61,6 +61,6 @@ urplu1JVIyC+HrgPzjn8O9LiqWtoerTu//nAchRHYbLoWgtjrJj1440duevBu3Jh
 IxtUzgjCi5ovSe9hTtg1a4lBJCH5/rz67EMIVIcSbDWfQCnDc1EW6iigmYyS7TuX
 2QsVsE+kwKbrEI+KH15qQZfyCIq9FEzbqfbFRcTLKl50JPztwhmFw8HjI/UsTpgF
 Hfze5uUtkdNPgqRTC+nEE+17wFypJbx4hLSl3gmv
-=cAGA
+=AZQY
 -----END PGP PUBLIC KEY BLOCK-----
 <!-- public-key:end -->
